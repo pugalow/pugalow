@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="369" height="48" viewBox="0 0 369 48">
+<g fill="#101720" stroke="#394857"><rect x=".5" y=".5" width="135" height="47" rx="8"/><rect x="147.5" y=".5" width="110" height="47" rx="8"/><rect x="269.5" y=".5" width="99" height="47" rx="8"/></g>
+<g fill="#ecf1f8" font-family="Arial,sans-serif" font-size="17"><text x="54" y="30">Python</text><text x="197" y="30">Rust</text><text x="324" y="30">Go</text></g>
+<g transform="translate(15 10)" fill="#8ad2ff"><path id="p" fill-rule="evenodd" d="M7 8V5Q7 1 14 1T21 5V10Q21 13.4 17 13.4H11Q6 13.4 6 19V21H5Q1 21 1 15T5 9H14V8ZM10 4a1.2 1.2 0 1 0 .01 0"/><use href="#p" transform="rotate(180 14 14)" fill="#65aadd"/></g>
+<g stroke="#86cafa" fill="none" stroke-width="2.5"><circle cx="173" cy="24" r="11"/><circle cx="173" cy="24" r="13" stroke-dasharray="2.55 2.55"/></g>
+<g fill="#86cafa" font-family="DejaVu Sans,sans-serif" font-weight="bold"><text x="167" y="30" font-size="16">R</text><text transform="translate(287 31) skewX(-15)" font-size="18" letter-spacing="-1">GO</text><path d="M279 22h10v1h-10zm3 3h6v1h-6zm2 3h4v1h-4z"/></g></svg>
