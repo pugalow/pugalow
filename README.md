@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Patr1ck19/Patr1ck19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | AI & Technology Enthusiast
 
-Here are some ideas to get you started:
+## 🎓 Learning & Completion Badges
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### OpenAI Academy
+
+<p align="center">
+  <a href="https://oaiacademy.credential.net/e170a375-107f-48d2-a51c-776a3d8931a7">
+    <img src="./50112a07-be25-4098-a7ae-3df05cdce20d.png" width="100" alt="AI Foundations"/>
+  </a>
+</p>
